@@ -64,3 +64,7 @@ The API key is loaded client-side via `VITE_GEMINI_API_KEY`. For production, use
 - "What is the time complexity of merge sort?"
 - "Review my bubble sort implementation"
 - "Difference between BFS and DFS with code"
+
+
+
+click on link to see project https://dsa-interview-chatbot-bhanu.vercel.app/
